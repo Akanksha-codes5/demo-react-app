@@ -1,16 +1,44 @@
-# React + Vite
+# Demo College Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A demo college website built to showcase modern front-end web development using **HTML5**, **CSS3**, **JavaScript (ES6)**, and **React**.  
+The project demonstrates page routing, component-based architecture, and fetching mocked data from an external API.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📌 Features
 
-## React Compiler
+- Component-based structure using React
+- Client-side routing
+- Mocked profile data fetched from JSONPlaceholder API
+- Clean and user-friendly layout
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **HTML5** – Semantic structure  
+- **CSS3** – Styling and layout  
+- **JavaScript (ES6)** – Logic and interactivity  
+- **React** – UI components and state management  
+- **JSONPlaceholder** – Mock API for profile data  
+
+---
+
+## 📄 Pages Included
+
+- **Home** – Landing page of the college website  
+- **About Us** – Information about the college  
+- **Departments** – List of academic departments  
+- **Profile** – Displays user profile data fetched from JSONPlaceholder  
+- **Contact Us** – Contact information and form  
+- **Page Not Found (404)** – Displayed for invalid routes  
+
+---
+
+## 🔄 API Usage
+
+- Profile data is mocked using **JSONPlaceholder**
+- Sample endpoint used:
+
+```bash
+https://jsonplaceholder.typicode.com/users

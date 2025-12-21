@@ -17,7 +17,7 @@ import ProfileDetails from './ProfieDetails'
 export default function App() {
     return (
         <>
-            <BrowserRouter>
+            <BrowserRouter basename="/demo-react-app">
                 <Routes>
                     <Route path="/" element={<Home />} />
                     <Route path="/about" element={<About />} />
